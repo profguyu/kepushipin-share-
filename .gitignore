@@ -1,0 +1,22 @@
+.DS_Store
+*.mp4
+*.wav
+*.mp3
+*.fcpxml
+*.png
+*.jpg
+*.jpeg
+
+# 防止意外提交本地组件/模板/成品
+templates/
+archives/
+projects/
+public/
+audio_segments/
+recording/
+node_modules/
+
+# 防止意外提交密钥
+.env
+*.key
+secrets.*
