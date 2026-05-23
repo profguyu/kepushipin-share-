@@ -18,9 +18,12 @@ kepushipin-share/
 │  ├─ fcpxml.md               # 多段拼接 → Final Cut Pro
 │  └─ cover.md                # 三尺寸封面 (横版/3:4/竖版)
 │
-└─ vertical/                  # 竖版 (1080×1920) — 抖音/小红书等
-   ├─ SKILL.md
-   └─ style_guide.md
+├─ vertical/                  # 竖版 (1080×1920) — 抖音/小红书等
+│  ├─ SKILL.md
+│  └─ style_guide.md
+│
+└─ video-engines/             # 视频形态库 · 四引擎选型决策树
+   └─ SKILL.md                # Slidev / Remotion / HyperFrames / Seedance
 ```
 
 ## 安装
@@ -29,8 +32,9 @@ kepushipin-share/
 git clone https://github.com/0xquqi/kepushipin-share.git
 # Claude Code 全局 skill (Mac/Linux)
 mkdir -p ~/.claude/skills
-cp -r kepushipin-share/horizontal ~/.claude/skills/kepushipin
-cp -r kepushipin-share/vertical   ~/.claude/skills/vertical-kepushipin
+cp -r kepushipin-share/horizontal    ~/.claude/skills/kepushipin
+cp -r kepushipin-share/vertical      ~/.claude/skills/vertical-kepushipin
+cp -r kepushipin-share/video-engines ~/.claude/skills/video-engines
 ```
 
 下次启动 Claude Code 会自动加载。
@@ -72,7 +76,7 @@ skill 里有几处是**原作者品牌/私钥**,使用前请改成你自己的:
 
 - [x] 横版 skill (8 module)
 - [x] 竖版 skill (2 module)
-- [ ] 视频形态库 skill (Remotion / HyperFrames / Slidev 三引擎选型)
+- [x] 视频形态库 skill (Slidev / Remotion / HyperFrames / Seedance 四引擎选型决策树)
 - [ ] 视频合规 skill (国内三平台审核红线)
 
 ## 协议
